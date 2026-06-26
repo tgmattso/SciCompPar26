@@ -1,5 +1,7 @@
 # Scientific Computing in Parallel ... for physics students
 
+Note: This repository will be removed by the end of June 2026
+
 These materials support a lecture series on the use of parallel computing for scientific applications. The intended audience is students of Physics.
 
 The repository will hold PDF files for the lectures, a file (learningC.c) that describes all the elements of the C programming language we will use, and a directory of Code.
