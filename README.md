@@ -1,6 +1,6 @@
 # Scientific Computing in Parallel ... for physics students
 
-Note: This repository will be removed by the end of June 2026
+Note: This repository will be removed by the end of June 2026. Grab it now if you want it.
 
 These materials support a lecture series on the use of parallel computing for scientific applications. The intended audience is students of Physics.
 
